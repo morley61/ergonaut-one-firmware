@@ -29,6 +29,9 @@
         compatible = "zmk,keymap";
 
         default_layer {
+            // QWERTY / Windows Japanese IME:
+            // Tap GRAVE for 半角/全角 (IME toggle); hold for Left Ctrl.
+            // Tap SPACE for conversion; hold for Left Shift.
             display-name = "MAIN";
             bindings = <
                 &mt LGUI RBKT     &kp Q   &kp W   &kp E         &kp R             &kp T         &kp Y         &kp U            &kp I         &kp O     &kp P      &kp LBKT       
@@ -37,6 +40,7 @@
                                                   &lt RSE TAB   &mt LSHFT SPACE   &lt LWR RET   &lt LWR ESC   &mt RSHFT BSPC   &lt RSE DEL
             >;
         };
+        // Hold a LOWER thumb key for symbols, numbers, and F-keys.
         lower_layer {
             display-name = "SYM";
             bindings = <
@@ -47,6 +51,7 @@
             >;
         };
 
+        // Hold a RAISE thumb key for numpad, navigation, and editing.
         raise_layer {
             display-name = "NUM";
             bindings = <
@@ -56,6 +61,7 @@
                                                                 &trans      &trans      &trans         &trans         &trans     &trans
             >;
         };
+        // LOWER + RAISE activates Bluetooth / bootloader adjustment layer.
         adjust_layer {
             display-name = "ADJ";
             bindings = <
